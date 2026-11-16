@@ -14,3 +14,15 @@ Essa Decisão foi tomada para evitar a sobrecarga dos funcionarios, melhorar a p
 <br>
 <p> Os dois primeiros projetos serão o novo sistema de ponto eletrônico e a automação da folha de pagamento, pois apresentam maior prioridade. Quando um dos projetos for concluido, outro será iniciado, seguindo a ordem de prioridade estabelecida no quadro kanbam.</p>
 <p> Dessa forma, a equipe consegue manter o foco, organizar melhor os recursos e controlar o andamento dos projetos. </p>
+<br>
+Etapa 3
+<br>
+<p>A comunicação será realizada de maneira transparente e profissional, explicando que o projeto Portal do Colaborador é importante para a empresas, porém existem projetos com maior urgência e prioridade no momento.
+Será informado ao diretor que a equipe possui recuros limitados e que precisamos respeitar o limite WIP para evitar sobrecargas e garantir a qualidade das entregas.</p>
+<br>
+<p> O projeto permanecerá no quadro Kanbam, na coluna A fazer aguardando a conclusão dos projetos prioritários e a disponibilidade da equipe.
+O diretor também será informadop periodicamente sobre o planejamento e a previsão de inicio do projeto.</p>
+<br>
+
+
+
